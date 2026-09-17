@@ -1,0 +1,6 @@
+{
+  "name": "Shadow AI Exfiltration Guard",
+  "description": "Endpoint-level data exfiltration guard (CY002) with split-screen employee GenAI chat and centralized SOC security console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
